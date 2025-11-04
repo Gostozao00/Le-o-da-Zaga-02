@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin: 50px;
+    background:linear-gradient(to right,rgb(211, 103, 103),rgb(255, 0, 0));
+    color:whitesmoke
+}
+
+h1,h2{
+    background-color: white;
+    text-decoration: underline;
+    border-radius: 30px;
+    color:black
+}
+
+.imagens {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  font-family: Arial, sans-serif;
+  justify-content: center;
+}
+.texto {
+ max-width: 250px;
+  font-size: 16px;
+  text-align: center;
+  color: #000000;
+  line-height: 1.5;
+  background-color: white;
+  border-radius: 20px;
+}
+
+img {
+    background-color: white;
+    border-radius: 15px;
+}
